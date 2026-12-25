@@ -1,0 +1,62 @@
+name: basmati
+description: تطبيق بصمتي لتتبع الحضور والانصراف والاستدعاءات بدون إنترنت بالكامل (RTL).
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # إدارة الحالة (State Management)
+  flutter_riverpod: ^2.6.1
+
+  # قاعدة البيانات المحلية السريعة بدون إنترنت (Hive)
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # التقويم والتواريخ والترجمة العربية
+  table_calendar: ^3.1.2
+  intl: ^0.19.0
+
+  # الإشعارات المحلية في الخلفية
+  flutter_local_notifications: ^17.2.3
+  timezone: ^0.9.4
+  flutter_timezone: ^3.0.1
+
+  # توليد التقارير PDF و CSV ومشاركتها
+  pdf: ^3.11.1
+  printing: ^5.13.3
+  csv: ^6.0.0
+  path_provider: ^2.1.4
+  share_plus: ^10.0.2
+  file_picker: ^8.1.2
+
+  # الخطوط والأيقونات
+  google_fonts: ^6.2.1
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/fonts/
+  fonts:
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/Cairo-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Cairo-Bold.ttf
+          weight: 700
+    - family: Tajawal
+      fonts:
+        - asset: assets/fonts/Tajawal-Regular.ttf
+          weight: 400
